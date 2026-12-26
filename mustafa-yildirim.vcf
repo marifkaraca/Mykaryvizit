@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Yıldırım;Mustafa;;;
+FN;CHARSET=UTF-8:Mustafa Yıldırım
+ORG;CHARSET=UTF-8:Surtaş
+TITLE;CHARSET=UTF-8:Saha Koordinatörü
+TEL;TYPE=CELL:+905423482548
+EMAIL;TYPE=INTERNET:mustafayildirimmm@gmail.com
+URL:https://www.bodrumsurtas.com
+ADR;TYPE=WORK;CHARSET=UTF-8:;;Bahçelievler Mah. Beyoğlu Cad. No:28/A-4;Bodrum;Muğla;;Türkiye
+END:VCARD
