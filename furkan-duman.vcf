@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N;CHARSET=UTF-8:Duman;Furkan;;;
+FN;CHARSET=UTF-8:Furkan Duman
+ORG;CHARSET=UTF-8:Surtaş
+TITLE;CHARSET=UTF-8:Bölge Müdürü
+TEL;TYPE=CELL:+905323384360
+EMAIL;TYPE=INTERNET:furkandum@gmail.com
+URL:https://www.bodrumsurtas.com
+ADR;TYPE=WORK;CHARSET=UTF-8:;;Bahçelievler Mah. 7026/1 Sk. No:4/6;Bodrum;Muğla;;Türkiye
+END:VCARD
